@@ -276,3 +276,10 @@ a.contact-card:hover{border-color:var(--green-2)}
 @media(max-width:899px){.hero .ph--photo img{object-position:38% 50%!important}}
 .hero-overlay{background:linear-gradient(180deg,rgba(10,11,10,.35) 0%,rgba(10,11,10,.55) 45%,rgba(10,11,10,.95) 100%),linear-gradient(90deg,rgba(10,11,10,.75),transparent 75%)}
 .reviews[hidden]{display:none}
+
+/* 4-item trust bar, 3-item stats */
+.trust li:last-child{grid-column:auto;border-bottom:0}
+.trust li:nth-child(3){border-bottom:0}
+@media(min-width:900px){.trust ul{grid-template-columns:repeat(4,1fr)}}
+.stats div:last-child{grid-column:1/-1}
+@media(min-width:600px){.stats{grid-template-columns:repeat(3,1fr)}.stats div:last-child{grid-column:auto}}
