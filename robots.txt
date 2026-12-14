@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qclandscapellc.com/sitemap.xml
