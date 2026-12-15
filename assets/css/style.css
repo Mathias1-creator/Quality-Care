@@ -283,7 +283,3 @@ a.contact-card:hover{border-color:var(--green-2)}
 @media(min-width:900px){.trust ul{grid-template-columns:repeat(4,1fr)}}
 .stats div:last-child{grid-column:1/-1}
 @media(min-width:600px){.stats{grid-template-columns:repeat(3,1fr)}.stats div:last-child{grid-column:auto}}
-
-/* Lift the mobile call/text bar above any badge a host pins to the bottom */
-.sticky-cta{bottom:var(--badge-h,0px)}
-@media(max-width:899px){body{padding-bottom:calc(72px + var(--badge-h,0px))}}
